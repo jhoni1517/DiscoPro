@@ -1,4 +1,4 @@
-# Disco Pro 7.7.1
+# Disco Pro 7.8
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,9 +9,9 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 7.7.1
-• Impressoras › 'Voltar impressoras automaticamente': devolve impressora que sumiu ou ficou 'driver indisponível' (driver, porta e todas as configurações) a partir do ponto de restauração, sem restaurar o resto do PC.
-• Corrigidas as datas dos pontos de restauração (31/12/1969).
-• Modo protegido (desde a 7.7): o Disco Pro não mexe em sistema, drivers, impressoras e dispositivos.
+## Novidades da 7.8
+• Acesso remoto (menu 'Acesso remoto'): entre no PC do cliente de qualquer lugar, de graça (motor RustDesk). 'Meus PCs' com senha guardada, conectar e transferir arquivos com um clique.
+• Modo cliente: 'Preparar este PC para o cliente' — abre com o Windows, monitora, limpa toda semana só o que é seguro e mostra uma tela simples ao cliente. O modo completo só abre com a sua senha.
+• Antes e depois automático: se algo sumir ou quebrar depois de uma tarefa, aparece 'Voltar como estava'.
 
-sha256 do exe: `49fafc5e528286ed60b6e4a42b5b4d8a92d8a2c70e99ba66635d8f710e2c0988`
+sha256 do exe: `df0d5d923118ae99794bbbcffbb1f188aec79d9ef611a2c9f5d5eac9786db9a1`

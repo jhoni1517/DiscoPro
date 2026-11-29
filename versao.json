@@ -1,9 +1,14 @@
 {
- "version": "7.7.1",
+ "version": "7.8",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "49fafc5e528286ed60b6e4a42b5b4d8a92d8a2c70e99ba66635d8f710e2c0988",
- "size": 33896831,
- "notes": "• Impressoras › 'Voltar impressoras automaticamente': devolve impressora que sumiu ou ficou 'driver indisponível' (driver, porta e todas as configurações) a partir do ponto de restauração, sem restaurar o resto do PC.\n• Corrigidas as datas dos pontos de restauração (31/12/1969).\n• Modo protegido (desde a 7.7): o Disco Pro não mexe em sistema, drivers, impressoras e dispositivos.",
+ "sha256": "df0d5d923118ae99794bbbcffbb1f188aec79d9ef611a2c9f5d5eac9786db9a1",
+ "size": 33934701,
+ "notes": "• Acesso remoto (menu 'Acesso remoto'): entre no PC do cliente de qualquer lugar, de graça (motor RustDesk). 'Meus PCs' com senha guardada, conectar e transferir arquivos com um clique.\n• Modo cliente: 'Preparar este PC para o cliente' — abre com o Windows, monitora, limpa toda semana só o que é seguro e mostra uma tela simples ao cliente. O modo completo só abre com a sua senha.\n• Antes e depois automático: se algo sumir ou quebrar depois de uma tarefa, aparece 'Voltar como estava'.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
- "date": "2026-11-24"
+ "date": "2026-11-28",
+ "rustdesk": {
+  "version": "1.5.0",
+  "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.0/rustdesk-1.5.0-x86_64.exe",
+  "sha256": "8555777215510d83d2d61c9dc984e4fcc838bd7e79f9d18a42585431f5e8bb47"
+ }
 }
