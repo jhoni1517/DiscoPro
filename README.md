@@ -1,4 +1,4 @@
-# Disco Pro 7.8
+# Disco Pro 7.9
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,9 +9,10 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 7.8
-• Acesso remoto (menu 'Acesso remoto'): entre no PC do cliente de qualquer lugar, de graça (motor RustDesk). 'Meus PCs' com senha guardada, conectar e transferir arquivos com um clique.
-• Modo cliente: 'Preparar este PC para o cliente' — abre com o Windows, monitora, limpa toda semana só o que é seguro e mostra uma tela simples ao cliente. O modo completo só abre com a sua senha.
-• Antes e depois automático: se algo sumir ou quebrar depois de uma tarefa, aparece 'Voltar como estava'.
+## Novidades da 7.9
+• Novo menu 'PC fraco e HD': Raio-X da lentidão com o que comprar (SSD, memória certa) e laudo para o cliente.
+• Modo leve: tira os 'enfeites' que pesam (efeitos, Widgets, propagandas, apps escondidos, Copilot), com Desfazer. Funciona com o Modo protegido.
+• Inicialização em fila: os programas abrem um de cada vez quando o disco desafoga.
+• Navegador econômico (Chrome/Edge) e histórico do tempo para ligar.
 
-sha256 do exe: `df0d5d923118ae99794bbbcffbb1f188aec79d9ef611a2c9f5d5eac9786db9a1`
+sha256 do exe: `3c090fe3ff14c120751403c5252f6d85d45ecdc85cd0c29f6202461375c540de`

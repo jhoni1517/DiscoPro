@@ -1,9 +1,9 @@
 {
- "version": "7.8",
+ "version": "7.9",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "df0d5d923118ae99794bbbcffbb1f188aec79d9ef611a2c9f5d5eac9786db9a1",
- "size": 33934701,
- "notes": "• Acesso remoto (menu 'Acesso remoto'): entre no PC do cliente de qualquer lugar, de graça (motor RustDesk). 'Meus PCs' com senha guardada, conectar e transferir arquivos com um clique.\n• Modo cliente: 'Preparar este PC para o cliente' — abre com o Windows, monitora, limpa toda semana só o que é seguro e mostra uma tela simples ao cliente. O modo completo só abre com a sua senha.\n• Antes e depois automático: se algo sumir ou quebrar depois de uma tarefa, aparece 'Voltar como estava'.",
+ "sha256": "3c090fe3ff14c120751403c5252f6d85d45ecdc85cd0c29f6202461375c540de",
+ "size": 33972350,
+ "notes": "• Novo menu 'PC fraco e HD': Raio-X da lentidão com o que comprar (SSD, memória certa) e laudo para o cliente.\n• Modo leve: tira os 'enfeites' que pesam (efeitos, Widgets, propagandas, apps escondidos, Copilot), com Desfazer. Funciona com o Modo protegido.\n• Inicialização em fila: os programas abrem um de cada vez quando o disco desafoga.\n• Navegador econômico (Chrome/Edge) e histórico do tempo para ligar.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-11-28",
  "rustdesk": {
