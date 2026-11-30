@@ -1,4 +1,4 @@
-# Disco Pro 8.0
+# Disco Pro 8.0.1
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,10 +9,8 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.0
-• Novo menu 'Área Gamer': quantos FPS este PC faz em ~30 jogos (Baixo a Ultra, 1080p a 4K), com o FPS medido de verdade ao lado.
-• Teste do processador (1 núcleo e todos os núcleos) com comparação com processadores conhecidos.
-• Simulador de upgrade (placa, processador, memória) e antes e depois automático de cada upgrade.
-• Checagem para jogar (monitor em Hz errado, XMP, dual channel) e ping para os servidores de São Paulo.
+## Novidades da 8.0.1
+• Menu lateral organizado em grupos que abrem e fecham, com o grupo Gamer (Área Gamer, Modo Jogo, Placa de vídeo, Estabilidade e OC, Teste de estresse, Sensores). 'Encolher menu' deixa só os ícones.
+• Corrigido o erro '[Errno 22] Invalid argument' na Área Gamer e em Componentes.
 
-sha256 do exe: `a953dab4c90dfc31fe05a537f0397eab9a7cda39d3271a625b7f908c2ff30380`
+sha256 do exe: `b74906dd2632be0d61b63472e5952c5246bede17c04e32259a97b153e209d570`
