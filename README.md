@@ -1,4 +1,4 @@
-# Disco Pro 8.0.3
+# Disco Pro 8.0.4
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.0.3
-Área Gamer redesenhada (uso e temperatura ao vivo, Preparar para jogar, tabela de FPS limpa); VRAM certa (RTX 5060 Ti 8 GB); simulador mostra o ganho real do processador; fonte e ícones novos.
+## Novidades da 8.0.4
+Medidor de FPS novo por cima do jogo (F12), troca de perfil da placa no jogo com teste antes x depois, medir sozinho ao abrir jogo, itens na bandeja e grupo Gamer com tema escuro.
 
-sha256 do exe: `324a5202d67784063c54e3b554508557e21b979804292729d686e662f2d8e02f`
+sha256 do exe: `9aa539304998e4ad5d7305164bd054b802c2ab9f1d3871b0d4b69141d2885f84`
