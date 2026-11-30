@@ -1,11 +1,11 @@
 {
- "version": "7.9",
+ "version": "8.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "3c090fe3ff14c120751403c5252f6d85d45ecdc85cd0c29f6202461375c540de",
- "size": 33972350,
- "notes": "• Novo menu 'PC fraco e HD': Raio-X da lentidão com o que comprar (SSD, memória certa) e laudo para o cliente.\n• Modo leve: tira os 'enfeites' que pesam (efeitos, Widgets, propagandas, apps escondidos, Copilot), com Desfazer. Funciona com o Modo protegido.\n• Inicialização em fila: os programas abrem um de cada vez quando o disco desafoga.\n• Navegador econômico (Chrome/Edge) e histórico do tempo para ligar.",
+ "sha256": "a953dab4c90dfc31fe05a537f0397eab9a7cda39d3271a625b7f908c2ff30380",
+ "size": 34004048,
+ "notes": "• Novo menu 'Área Gamer': quantos FPS este PC faz em ~30 jogos (Baixo a Ultra, 1080p a 4K), com o FPS medido de verdade ao lado.\n• Teste do processador (1 núcleo e todos os núcleos) com comparação com processadores conhecidos.\n• Simulador de upgrade (placa, processador, memória) e antes e depois automático de cada upgrade.\n• Checagem para jogar (monitor em Hz errado, XMP, dual channel) e ping para os servidores de São Paulo.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
- "date": "2026-11-28",
+ "date": "2026-11-30",
  "rustdesk": {
   "version": "1.5.0",
   "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.0/rustdesk-1.5.0-x86_64.exe",

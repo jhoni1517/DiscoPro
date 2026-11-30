@@ -1,4 +1,4 @@
-# Disco Pro 7.9
+# Disco Pro 8.0
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,10 +9,10 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 7.9
-• Novo menu 'PC fraco e HD': Raio-X da lentidão com o que comprar (SSD, memória certa) e laudo para o cliente.
-• Modo leve: tira os 'enfeites' que pesam (efeitos, Widgets, propagandas, apps escondidos, Copilot), com Desfazer. Funciona com o Modo protegido.
-• Inicialização em fila: os programas abrem um de cada vez quando o disco desafoga.
-• Navegador econômico (Chrome/Edge) e histórico do tempo para ligar.
+## Novidades da 8.0
+• Novo menu 'Área Gamer': quantos FPS este PC faz em ~30 jogos (Baixo a Ultra, 1080p a 4K), com o FPS medido de verdade ao lado.
+• Teste do processador (1 núcleo e todos os núcleos) com comparação com processadores conhecidos.
+• Simulador de upgrade (placa, processador, memória) e antes e depois automático de cada upgrade.
+• Checagem para jogar (monitor em Hz errado, XMP, dual channel) e ping para os servidores de São Paulo.
 
-sha256 do exe: `3c090fe3ff14c120751403c5252f6d85d45ecdc85cd0c29f6202461375c540de`
+sha256 do exe: `a953dab4c90dfc31fe05a537f0397eab9a7cda39d3271a625b7f908c2ff30380`
