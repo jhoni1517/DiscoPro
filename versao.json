@@ -1,9 +1,9 @@
 {
- "version": "8.0.1",
+ "version": "8.0.2",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "b74906dd2632be0d61b63472e5952c5246bede17c04e32259a97b153e209d570",
- "size": 34008308,
- "notes": "• Menu lateral organizado em grupos que abrem e fecham, com o grupo Gamer (Área Gamer, Modo Jogo, Placa de vídeo, Estabilidade e OC, Teste de estresse, Sensores). 'Encolher menu' deixa só os ícones.\n• Corrigido o erro '[Errno 22] Invalid argument' na Área Gamer e em Componentes.",
+ "sha256": "dd967a1f6c4296c9144d3a14687b341401a846847470df866b8096ab7cc486f8",
+ "size": 34022734,
+ "notes": "• Corrigido: depois de atualizar, a janela podia abrir com a tela (menu) da versão antiga. Depois desta atualização, feche e abra o Disco Pro uma vez.\n• Simulador de upgrade com busca, filtro por marca, 'só os que encaixam na minha placa-mãe' e sugestões prontas para este PC.\n• Teste do processador: modo sustentado de 10 min, comparação 'Para jogos' (cache X3D) e validação com o Cinebench R23 de verdade.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-11-30",
  "rustdesk": {
