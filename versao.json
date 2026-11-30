@@ -1,9 +1,9 @@
 {
- "version": "8.0.4",
+ "version": "8.0.5",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "9aa539304998e4ad5d7305164bd054b802c2ab9f1d3871b0d4b69141d2885f84",
- "size": 35256106,
- "notes": "Medidor de FPS novo por cima do jogo (F12), troca de perfil da placa no jogo com teste antes x depois, medir sozinho ao abrir jogo, itens na bandeja e grupo Gamer com tema escuro.",
+ "sha256": "9ba3bd8a37df85f8eae653b65ad2249137d8b28a7717b47ea7143a58a5749de3",
+ "size": 35262420,
+ "notes": "Visual novo no programa inteiro (escuro ou claro, escolhido na primeira abertura), Início com painel ao vivo e Área Gamer sem travar em Lendo o PC.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-11-30",
  "rustdesk": {
