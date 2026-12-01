@@ -1,9 +1,9 @@
 {
- "version": "8.0.6",
+ "version": "8.0.7",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "14ef7193e20985c00482d7bb58277f7407afcf6db375b47e2029e144f66676f6",
- "size": 35277459,
- "notes": "Acesso remoto com prazo (usuário e senha gerados por você: 1 hora a sempre, fecha sozinho) e drivers oficiais no automático.",
+ "sha256": "7ec5269c3311751d49d15139fabfa9ecbcf15bb4ef8cff544ed9be3dabe17056",
+ "size": 35284490,
+ "notes": "Drivers: correção da busca (erro 'elemento pipe vazio') e nova aba Por peça, estilo 3DP Chip.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-01",
  "rustdesk": {

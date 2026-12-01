@@ -1,4 +1,4 @@
-# Disco Pro 8.0.6
+# Disco Pro 8.0.7
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.0.6
-Acesso remoto com prazo (usuário e senha gerados por você: 1 hora a sempre, fecha sozinho) e drivers oficiais no automático.
+## Novidades da 8.0.7
+Drivers: correção da busca (erro 'elemento pipe vazio') e nova aba Por peça, estilo 3DP Chip.
 
-sha256 do exe: `14ef7193e20985c00482d7bb58277f7407afcf6db375b47e2029e144f66676f6`
+sha256 do exe: `7ec5269c3311751d49d15139fabfa9ecbcf15bb4ef8cff544ed9be3dabe17056`
