@@ -1,4 +1,4 @@
-# Disco Pro 8.1.0
+# Disco Pro 8.1.1
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.1.0
-Downloads funcionando em Windows Lite (certificados embutidos): PowerShell, WebView2 (instalador completo), drivers e atualizações.
+## Novidades da 8.1.1
+Otimização mais clara: ações travadas pelo Modo protegido aparecem apagadas (com botão para desligar) e o modo escolhido fica marcado.
 
-sha256 do exe: `0dc609c9019d509211b0cdfc57588403840cae1751080e5422d1d66ddd3d5da9`
+sha256 do exe: `9cc471a09d38fe58a43a211d96bf2d60cbd605faf703da4eaaac1fd75838d64b`

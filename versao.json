@@ -1,9 +1,9 @@
 {
- "version": "8.1.0",
+ "version": "8.1.1",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "0dc609c9019d509211b0cdfc57588403840cae1751080e5422d1d66ddd3d5da9",
- "size": 35507389,
- "notes": "Downloads funcionando em Windows Lite (certificados embutidos): PowerShell, WebView2 (instalador completo), drivers e atualizações.",
+ "sha256": "9cc471a09d38fe58a43a211d96bf2d60cbd605faf703da4eaaac1fd75838d64b",
+ "size": 35508411,
+ "notes": "Otimização mais clara: ações travadas pelo Modo protegido aparecem apagadas (com botão para desligar) e o modo escolhido fica marcado.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-01",
  "rustdesk": {
