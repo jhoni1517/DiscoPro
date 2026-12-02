@@ -1,9 +1,9 @@
 {
- "version": "8.2.0",
+ "version": "8.2.1",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "5a26037e32172c1877d00e4a067cc0aa52450ab001876428e86e810518dcad4c",
- "size": 35553188,
- "notes": "Vitrine e teste longo: testa o PC por 1 a 12 horas enquanto mostra o anúncio em tela cheia (foto, preço, peças, QR do WhatsApp), com laudo no fim.",
+ "sha256": "86c05c0a2aeeeea69e5e6737aebaa2459bca0c00e4fdc119ba31038b135272b6",
+ "size": 53110069,
+ "notes": "Voz humana do Dico (ElevenLabs v4) embutida, mudo no próprio Dico; vitrine com foto inteira, melhorar imagem, tirar fundo e logo da loja",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-02",
  "rustdesk": {
