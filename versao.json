@@ -1,9 +1,9 @@
 {
- "version": "8.2.1",
+ "version": "8.2.2",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "86c05c0a2aeeeea69e5e6737aebaa2459bca0c00e4fdc119ba31038b135272b6",
- "size": 53110069,
- "notes": "Voz humana do Dico (ElevenLabs v4) embutida, mudo no próprio Dico; vitrine com foto inteira, melhorar imagem, tirar fundo e logo da loja",
+ "sha256": "2f642ff177ac8015e466f1890a1dd4664d950fba55632cd44aeef99728e6b820",
+ "size": 53126323,
+ "notes": "Drivers: Resolver tudo sozinho — acha o driver oficial certo de cada peça, confere o código e a versão do Windows e instala direto na peça (funciona em Windows Lite)",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-02",
  "rustdesk": {

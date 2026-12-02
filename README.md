@@ -1,4 +1,4 @@
-# Disco Pro 8.2.1
+# Disco Pro 8.2.2
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.2.1
-Voz humana do Dico (ElevenLabs v4) embutida, mudo no próprio Dico; vitrine com foto inteira, melhorar imagem, tirar fundo e logo da loja
+## Novidades da 8.2.2
+Drivers: Resolver tudo sozinho — acha o driver oficial certo de cada peça, confere o código e a versão do Windows e instala direto na peça (funciona em Windows Lite)
 
-sha256 do exe: `86c05c0a2aeeeea69e5e6737aebaa2459bca0c00e4fdc119ba31038b135272b6`
+sha256 do exe: `2f642ff177ac8015e466f1890a1dd4664d950fba55632cd44aeef99728e6b820`
