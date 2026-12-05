@@ -1,9 +1,9 @@
 {
- "version": "8.3.0",
+ "version": "8.3.1",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "77e3c7de7b5ed7e1ec0e1b6fba2f64c6ccdb589a3c4e468fb28abdd88ad3647a",
- "size": 56382359,
- "notes": "Passar arquivos grandes: jogos e pastas de qualquer tamanho direto entre dois PCs, 6 canais, criptografado, continua de onde parou",
+ "sha256": "01fb833e40cfe0752a665bbad1d15edcc699e20dabea52053e6f989305455fe7",
+ "size": 56383429,
+ "notes": "Correção: envio de arquivos grandes parado em 0% (caminhos longos e arquivos travados)",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-05",
  "rustdesk": {
