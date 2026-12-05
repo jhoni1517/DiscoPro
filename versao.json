@@ -1,11 +1,11 @@
 {
- "version": "8.2.2",
+ "version": "8.3.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "2f642ff177ac8015e466f1890a1dd4664d950fba55632cd44aeef99728e6b820",
- "size": 53126323,
- "notes": "Drivers: Resolver tudo sozinho — acha o driver oficial certo de cada peça, confere o código e a versão do Windows e instala direto na peça (funciona em Windows Lite)",
+ "sha256": "77e3c7de7b5ed7e1ec0e1b6fba2f64c6ccdb589a3c4e468fb28abdd88ad3647a",
+ "size": 56382359,
+ "notes": "Passar arquivos grandes: jogos e pastas de qualquer tamanho direto entre dois PCs, 6 canais, criptografado, continua de onde parou",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
- "date": "2026-12-02",
+ "date": "2026-12-05",
  "rustdesk": {
   "version": "1.5.0",
   "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.0/rustdesk-1.5.0-x86_64.exe",
