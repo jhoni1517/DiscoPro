@@ -1,4 +1,4 @@
-# Disco Pro 8.3.4
+# Disco Pro 8.3.5
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.3.4
-Galeria de wallpapers da loja na nuvem (todos os PCs) e escolha no fim da otimização
+## Novidades da 8.3.5
+Voz do Nexus no programa todo (209 frases), galeria de wallpapers sempre nas Configurações e botão para escolher wallpaper no fim da otimização
 
-sha256 do exe: `e520e39a8edfb5ac4c49b9522fb4b4e4a694b7033b65fd60833237222840fce0`
+sha256 do exe: `2f6c73c898100ff84dea459289122de84eb3fdf0186937cd0ba7e4108ab21cd5`
