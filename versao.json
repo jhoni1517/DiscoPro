@@ -1,9 +1,9 @@
 {
- "version": "8.3.5",
+ "version": "8.3.6",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "2f6c73c898100ff84dea459289122de84eb3fdf0186937cd0ba7e4108ab21cd5",
- "size": 60055259,
- "notes": "Voz do Nexus no programa todo (209 frases), galeria de wallpapers sempre nas Configurações e botão para escolher wallpaper no fim da otimização",
+ "sha256": "e654432119b14237f6626febf2f26aad76a198db2de8be72586f5e820e9fec14",
+ "size": 61583158,
+ "notes": "Só a voz do Nexus (285 frases, sem voz do Windows), dicas faladas e galeria de wallpapers que baixa sozinha",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-10",
  "rustdesk": {
