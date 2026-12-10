@@ -1,9 +1,9 @@
 {
- "version": "8.3.3",
+ "version": "8.3.4",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "d371d3c5204af775be02103cbe48d9d9987925750a8680f75ed379d61b97510c",
- "size": 56432257,
- "notes": "Saúde dos discos no Windows Lite: lista de discos pelo WMI e smartmontools sem winget",
+ "sha256": "e520e39a8edfb5ac4c49b9522fb4b4e4a694b7033b65fd60833237222840fce0",
+ "size": 56448672,
+ "notes": "Galeria de wallpapers da loja na nuvem (todos os PCs) e escolha no fim da otimização",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-10",
  "rustdesk": {
