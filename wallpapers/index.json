@@ -1,1 +1,36 @@
-{"items": []}
+{
+ "items": [
+  {
+   "file": "nexus-classico-8k.jpg",
+   "name": "Nexus Clássico",
+   "w": 7680,
+   "h": 4320,
+   "size": 5299814,
+   "t": 1796933433
+  },
+  {
+   "file": "nexus-batalha-1-8k.jpg",
+   "name": "Nexus Batalha 1",
+   "w": 7680,
+   "h": 4320,
+   "size": 8022753,
+   "t": 1796933433
+  },
+  {
+   "file": "nexus-batalha-2-8k.jpg",
+   "name": "Nexus Batalha 2",
+   "w": 7680,
+   "h": 4320,
+   "size": 8289565,
+   "t": 1796933433
+  },
+  {
+   "file": "mascote-nexus-oficial-8k.jpg",
+   "name": "Mascote Nexus Oficial",
+   "w": 7680,
+   "h": 4320,
+   "size": 4276737,
+   "t": 1796933433
+  }
+ ]
+}
