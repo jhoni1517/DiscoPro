@@ -1,11 +1,11 @@
 {
- "version": "8.5.0",
+ "version": "8.5.1",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "0db6c790d5147fdc4c99f4f56feae8b6a40a3df181ec702a272681efda4b858a",
- "size": 61733140,
- "notes": "Três aparências (Editorial, Console, Cockpit) com claro e escuro; Jogos redesenhado; nova página Windows Ultra Leve com até 72 ajustes e Desfazer tudo.",
+ "sha256": "573f9c8a2ec4dfb22c830a851fe88f13cfeddc6329be9252a89cd6b571261936",
+ "size": 61755807,
+ "notes": "Só uma janela aberta por vez; corrigido 'Selecione ao menos uma ação'; Console escuro como padrão; Editorial e Cockpit iguais aos modelos; nova tela Vida útil dos discos.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "rustdesk": {
   "version": "1.5.0",
   "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.0/rustdesk-1.5.0-x86_64.exe",
