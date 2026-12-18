@@ -1,4 +1,4 @@
-# Disco Pro 8.4.0
+# Disco Pro 8.5.0
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.4.0
-Jogos e Placa de vídeo refeitos (medidor de FPS novo, overclock seguro), teste completo do processador, informações do sistema, Turbo para PC fraco e só a voz do Nexus
+## Novidades da 8.5.0
+Três aparências (Editorial, Console, Cockpit) com claro e escuro; Jogos redesenhado; nova página Windows Ultra Leve com até 72 ajustes e Desfazer tudo.
 
-sha256 do exe: `9ce6264409a127c0eef7a1b5bb261b91aa7e80ae95546edc412d2f197501e1b2`
+sha256 do exe: `0db6c790d5147fdc4c99f4f56feae8b6a40a3df181ec702a272681efda4b858a`

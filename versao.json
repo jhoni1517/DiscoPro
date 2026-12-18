@@ -1,9 +1,9 @@
 {
- "version": "8.4.0",
+ "version": "8.5.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "9ce6264409a127c0eef7a1b5bb261b91aa7e80ae95546edc412d2f197501e1b2",
- "size": 61714978,
- "notes": "Jogos e Placa de vídeo refeitos (medidor de FPS novo, overclock seguro), teste completo do processador, informações do sistema, Turbo para PC fraco e só a voz do Nexus",
+ "sha256": "0db6c790d5147fdc4c99f4f56feae8b6a40a3df181ec702a272681efda4b858a",
+ "size": 61733140,
+ "notes": "Três aparências (Editorial, Console, Cockpit) com claro e escuro; Jogos redesenhado; nova página Windows Ultra Leve com até 72 ajustes e Desfazer tudo.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-17",
  "rustdesk": {
