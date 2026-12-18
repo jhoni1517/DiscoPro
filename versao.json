@@ -1,11 +1,11 @@
 {
- "version": "8.3.6",
+ "version": "8.4.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "e654432119b14237f6626febf2f26aad76a198db2de8be72586f5e820e9fec14",
- "size": 61583158,
- "notes": "Só a voz do Nexus (285 frases, sem voz do Windows), dicas faladas e galeria de wallpapers que baixa sozinha",
+ "sha256": "9ce6264409a127c0eef7a1b5bb261b91aa7e80ae95546edc412d2f197501e1b2",
+ "size": 61714978,
+ "notes": "Jogos e Placa de vídeo refeitos (medidor de FPS novo, overclock seguro), teste completo do processador, informações do sistema, Turbo para PC fraco e só a voz do Nexus",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
- "date": "2026-12-10",
+ "date": "2026-12-17",
  "rustdesk": {
   "version": "1.5.0",
   "url": "https://github.com/rustdesk/rustdesk/releases/download/1.5.0/rustdesk-1.5.0-x86_64.exe",
