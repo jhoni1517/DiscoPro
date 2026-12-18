@@ -1,4 +1,4 @@
-# Disco Pro 8.6.0
+# Disco Pro 8.7.0
 
 Cuidado completo do PC com Windows 10/11.
 
@@ -9,7 +9,7 @@ Cuidado completo do PC com Windows 10/11.
 Depois de instalado, o próprio Disco Pro procura versão nova ao abrir e oferece atualizar
 (ou atualiza sozinho, se você escolher). Pela linha de comando: `DiscoPro.exe --atualizar`.
 
-## Novidades da 8.6.0
-Oficina de superfície do HD: leitura com mapa, remapear, renovar, apagar e testar, isolar pelo fim da partição e acompanhamento dos setores ruins.
+## Novidades da 8.7.0
+Windows Ultra Leve nível Máximo (estilo Windows Lite, 90 ajustes), porcentagem e aviso de conclusão, histórico do PC, o que está pesando agora, botão de aplicar corrigido.
 
-sha256 do exe: `ff7cc3146d6b2642c10302648497aa2f1d9a51e1ff22f437546a3e937ff5706c`
+sha256 do exe: `e0f37c218af096613d22555ee256221dd8b7c2e018d64faef94533dce34119cc`

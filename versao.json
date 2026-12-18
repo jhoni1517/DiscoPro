@@ -1,9 +1,9 @@
 {
- "version": "8.6.0",
+ "version": "8.7.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "ff7cc3146d6b2642c10302648497aa2f1d9a51e1ff22f437546a3e937ff5706c",
- "size": 61779384,
- "notes": "Oficina de superfície do HD: leitura com mapa, remapear, renovar, apagar e testar, isolar pelo fim da partição e acompanhamento dos setores ruins.",
+ "sha256": "e0f37c218af096613d22555ee256221dd8b7c2e018d64faef94533dce34119cc",
+ "size": 61799744,
+ "notes": "Windows Ultra Leve nível Máximo (estilo Windows Lite, 90 ajustes), porcentagem e aviso de conclusão, histórico do PC, o que está pesando agora, botão de aplicar corrigido.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-18",
  "rustdesk": {
