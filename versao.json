@@ -1,9 +1,9 @@
 {
- "version": "8.5.1",
+ "version": "8.6.0",
  "url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro.exe",
- "sha256": "573f9c8a2ec4dfb22c830a851fe88f13cfeddc6329be9252a89cd6b571261936",
- "size": 61755807,
- "notes": "Só uma janela aberta por vez; corrigido 'Selecione ao menos uma ação'; Console escuro como padrão; Editorial e Cockpit iguais aos modelos; nova tela Vida útil dos discos.",
+ "sha256": "ff7cc3146d6b2642c10302648497aa2f1d9a51e1ff22f437546a3e937ff5706c",
+ "size": 61779384,
+ "notes": "Oficina de superfície do HD: leitura com mapa, remapear, renovar, apagar e testar, isolar pelo fim da partição e acompanhamento dos setores ruins.",
  "portable_url": "https://raw.githubusercontent.com/jhoni1517/DiscoPro/main/DiscoPro_portatil.zip",
  "date": "2026-12-18",
  "rustdesk": {
